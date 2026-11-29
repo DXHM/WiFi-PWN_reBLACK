@@ -1,0 +1,21 @@
+Gemfile.lock
+android_app/build/
+android_app/app/build/
+android_app/.gradle/
+android_app/local.properties
+web_server/output/
+
+# 本地配置 / 设备信息（不上传）
+Config/
+*.keystore
+*.jks
+
+# 构建产物与备份
+build/
+*.orig
+*.bak
+arduino/Wi-PWN/*.bin
+
+# 大体积第三方二进制，可自行下载
+web_server/auto_generate.exe
+web_server/additional/auto_generate_source.zip
